@@ -1,1 +1,57 @@
-aW1wb3J0IHsgQ29ubmVjdGlvbiwgS2V5cGFpciwgTEFNUE9SVFNfUEVSX1NPTCwgUHVibGljS2V5IH0gZnJvbSAiQHNvbGFuYS93ZWIzLmpzIjsKaW1wb3J0IHsgZ2V0UnBjVXJsIH0gZnJvbSAiLi9jb25maWciOwoKZXhwb3J0IGZ1bmN0aW9uIGdldENvbm5lY3Rpb24oY29tbWl0bWVudDogImNvbmZpcm1lZCIgfCAicHJvY2Vzc2VkIiA9ICJjb25maXJtZWQiKTogQ29ubmVjdGlvbiB7CiAgcmV0dXJuIG5ldyBDb25uZWN0aW9uKGdldFJwY1VybCgpLCBjb21taXRtZW50KTsKfQoKLyoqCiAqIEJ1cm5lciB3YWxsZXQ6IGdlbmVyYXRlZCBpbiB0aGUgdmlzaXRvcidzIGJyb3dzZXIsIGtlcHQgaW4gbG9jYWxTdG9yYWdlLgogKiBPbmUtY2xpY2sgdHJhZGluZywgbm8gcG9wdXAuIFRoZSB2aXNpdG9yJ3MgYnVybmVyIE5FVkVSIGNyZWF0ZXMgbWFya2V0cyDigJQKICogbWFya2V0cyBhcmUgY3JlYXRlZCB3aXRoIHRoZSBidWlsZGVyJ3Mgb3duIHdhbGxldCAoc2VlIHBtLWFtbS50cykuCiAqIERldm5ldCBvbmx5LiBOZXZlciByZXVzZSBhIGJ1cm5lciBrZXlwYWlyIG9uIG1haW5uZXQuCiAqLwpjb25zdCBCVVJORVJfS0VZID0gInB5dGgtcHJpY2UtbWFya2V0OmJ1cm5lciI7CgpleHBvcnQgZnVuY3Rpb24gbG9hZE9yQ3JlYXRlQnVybmVyKCk6IEtleXBhaXIgewogIGlmICh0eXBlb2Ygd2luZG93ID09PSAidW5kZWZpbmVkIikgdGhyb3cgbmV3IEVycm9yKCJidXJuZXIgd2FsbGV0IGlzIGJyb3dzZXItb25seSIpOwogIGNvbnN0IHN0b3JlZCA9IHdpbmRvdy5sb2NhbFN0b3JhZ2UuZ2V0SXRlbShCVVJORVJfS0VZKTsKICBpZiAoc3RvcmVkKSB7CiAgICB0cnkgewogICAgICByZXR1cm4gS2V5cGFpci5mcm9tU2VjcmV0S2V5KFVpbnQ4QXJyYXkuZnJvbShKU09OLnBhcnNlKHN0b3JlZCkpKTsKICAgIH0gY2F0Y2ggewogICAgICAvLyBDb3JydXB0IGVudHJ5OiBmYWxsIHRocm91Z2ggYW5kIGdlbmVyYXRlIGEgZnJlc2ggb25lLgogICAgfQogIH0KICBjb25zdCBrcCA9IEtleXBhaXIuZ2VuZXJhdGUoKTsKICB3aW5kb3cubG9jYWxTdG9yYWdlLnNldEl0ZW0oQlVSTkVSX0tFWSwgSlNPTi5zdHJpbmdpZnkoQXJyYXkuZnJvbShrcC5zZWNyZXRLZXkpKSk7CiAgcmV0dXJuIGtwOwp9CgpleHBvcnQgZnVuY3Rpb24gZ2V0QnVybmVyUHVibGljS2V5KCk6IFB1YmxpY0tleSB8IG51bGwgewogIGlmICh0eXBlb2Ygd2luZG93ID09PSAidW5kZWZpbmVkIikgcmV0dXJuIG51bGw7CiAgY29uc3Qgc3RvcmVkID0gd2luZG93LmxvY2FsU3RvcmFnZS5nZXRJdGVtKEJVUk5FUl9LRVkpOwogIGlmICghc3RvcmVkKSByZXR1cm4gbnVsbDsKICB0cnkgewogICAgcmV0dXJuIEtleXBhaXIuZnJvbVNlY3JldEtleShVaW50OEFycmF5LmZyb20oSlNPTi5wYXJzZShzdG9yZWQpKSkucHVibGljS2V5OwogIH0gY2F0Y2ggewogICAgcmV0dXJuIG51bGw7CiAgfQp9CgovKiogRnVuZCBhIGJ1cm5lciB3aXRoIHRoZSBwbS1BTU0gZmF1Y2V0ICgxLDAwMCBtVVNEQyArIGRldm5ldCBTT0wpLiAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZnVuZEJ1cm5lcihvd25lcjogUHVibGljS2V5KTogUHJvbWlzZTx7IHNpZ25hdHVyZTogc3RyaW5nOyBzb2w/OiBudW1iZXIgfT4gewogIGNvbnN0IHsgRkFVQ0VUX1VSTCB9ID0gYXdhaXQgaW1wb3J0KCIuL2NvbmZpZyIpOwogIGNvbnN0IHJlcyA9IGF3YWl0IGZldGNoKEZBVUNFVF9VUkwsIHsKICAgIG1ldGhvZDogIlBPU1QiLAogICAgaGVhZGVyczogeyAiY29udGVudC10eXBlIjogImFwcGxpY2F0aW9uL2pzb24iIH0sCiAgICBib2R5OiBKU09OLnN0cmluZ2lmeSh7IHdhbGxldDogb3duZXIudG9CYXNlNTgoKSB9KSwKICB9KTsKICBjb25zdCBib2R5ID0gYXdhaXQgcmVzLmpzb24oKTsKICBpZiAoIXJlcy5vaykgdGhyb3cgbmV3IEVycm9yKGBmYXVjZXQgJHtyZXMuc3RhdHVzfTogJHtib2R5LmVycm9yID8/ICJ1bmtub3duIGVycm9yIn1gKTsKICByZXR1cm4gYm9keTsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGdldFNvbEJhbGFuY2UoY29ubjogQ29ubmVjdGlvbiwgb3duZXI6IFB1YmxpY0tleSk6IFByb21pc2U8bnVtYmVyPiB7CiAgcmV0dXJuIChhd2FpdCBjb25uLmdldEJhbGFuY2Uob3duZXIpKSAvIExBTVBPUlRTX1BFUl9TT0w7Cn0K
+import { Connection, Keypair, LAMPORTS_PER_SOL, PublicKey } from "@solana/web3.js";
+import { getRpcUrl } from "./config";
+
+export function getConnection(commitment: "confirmed" | "processed" = "confirmed"): Connection {
+  return new Connection(getRpcUrl(), commitment);
+}
+
+/**
+ * Burner wallet: generated in the visitor's browser, kept in localStorage.
+ * One-click trading, no popup. The visitor's burner NEVER creates markets —
+ * markets are created with the builder's own wallet (see pm-amm.ts).
+ * Devnet only. Never reuse a burner keypair on mainnet.
+ */
+const BURNER_KEY = "pyth-price-market:burner";
+
+export function loadOrCreateBurner(): Keypair {
+  if (typeof window === "undefined") throw new Error("burner wallet is browser-only");
+  const stored = window.localStorage.getItem(BURNER_KEY);
+  if (stored) {
+    try {
+      return Keypair.fromSecretKey(Uint8Array.from(JSON.parse(stored)));
+    } catch {
+      // Corrupt entry: fall through and generate a fresh one.
+    }
+  }
+  const kp = Keypair.generate();
+  window.localStorage.setItem(BURNER_KEY, JSON.stringify(Array.from(kp.secretKey)));
+  return kp;
+}
+
+export function getBurnerPublicKey(): PublicKey | null {
+  if (typeof window === "undefined") return null;
+  const stored = window.localStorage.getItem(BURNER_KEY);
+  if (!stored) return null;
+  try {
+    return Keypair.fromSecretKey(Uint8Array.from(JSON.parse(stored))).publicKey;
+  } catch {
+    return null;
+  }
+}
+
+/** Fund a burner with the pm-AMM faucet (1,000 mUSDC + devnet SOL). */
+export async function fundBurner(owner: PublicKey): Promise<{ signature: string; sol?: number }> {
+  const { FAUCET_URL } = await import("./config");
+  const res = await fetch(FAUCET_URL, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ wallet: owner.toBase58() }),
+  });
+  const body = await res.json();
+  if (!res.ok) throw new Error(`faucet ${res.status}: ${body.error ?? "unknown error"}`);
+  return body;
+}
+
+export async function getSolBalance(conn: Connection, owner: PublicKey): Promise<number> {
+  return (await conn.getBalance(owner)) / LAMPORTS_PER_SOL;
+}
