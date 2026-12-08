@@ -1,1 +1,24 @@
-IyBkZXBlbmRlbmNpZXMKbm9kZV9tb2R1bGVzLwoucG5wCi5wbnAuKgoKIyBuZXh0LmpzCi5uZXh0LwpvdXQvCmJ1aWxkLwoKIyBlbnYgLyBzZWNyZXRzIOKAlCBORVZFUiBjb21taXQgcmVhbCBrZXlzIG9yIHdhbGxldCBrZXlwYWlycwouZW52Ci5lbnYubG9jYWwKLmVudi4qLmxvY2FsCmRldm5ldC13YWxsZXQuanNvbgoqLXdhbGxldC5qc29uCioua2V5cGFpci5qc29uCgojIG1pc2MKLkRTX1N0b3JlCioubG9nCgojIHRzYyBidWlsZCBpbmZvCnRzY29uZmlnLnRzYnVpbGRpbmZvCg==
+# dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# next.js
+.next/
+out/
+build/
+
+# env / secrets — NEVER commit real keys or wallet keypairs
+.env
+.env.local
+.env.*.local
+devnet-wallet.json
+*-wallet.json
+*.keypair.json
+
+# misc
+.DS_Store
+*.log
+
+# tsc build info
+tsconfig.tsbuildinfo
