@@ -1,1 +1,86 @@
-Ly8gSW1wbGVtZW50YXRpb24gMDIgc2V0dGxlIHRlc3QgKHJ1biBBRlRFUiB0aGUgbWFya2V0IGVuZHMgfjAzOjI0IENTVCk6Ci8vIGV4ZXJjaXNlcyB0aGUgYXBwJ3Mgb3duIHNldHRsZSArIGNsYWltIGNvZGUgcGF0aHMg4oCUIHJlYWRTb2xQcmljZSwKLy8gZGVjaWRlT3V0Y29tZSwgcmVzb2x2ZVByaWNlTWFya2V0LCBjbGFpbSDigJQgdXNpbmcgdGhlIGJ1aWxkZXIgd2FsbGV0Ci8vICh0aGUgbWFya2V0IGF1dGhvcml0eSkuIFRoZSBidWlsZGVyIHdhbGxldCBpcyBOT1QgaW4gdGhlIHJlcG87IHRoaXMKLy8gc2NyaXB0IHJlYWRzIGl0IGZyb20gLi4vcG0tYW1tLXF1aWNrc3RhcnQvZGV2bmV0LXdhbGxldC5qc29uCi8vIChkZXZuZXQgb25seSwgbmV2ZXIgY29tbWl0dGVkKS4KaW1wb3J0IGZzIGZyb20gImZzIjsKaW1wb3J0IHsgS2V5cGFpciwgUHVibGljS2V5IH0gZnJvbSAiQHNvbGFuYS93ZWIzLmpzIjsKaW1wb3J0IHsgREVNT19NQVJLRVQsIFNUUklLRV9VU0QsIFVTRENfTUlOVCB9IGZyb20gIi4uL3NyYy9saWIvY29uZmlnIjsKaW1wb3J0IHsgcmVhZFNvbFByaWNlLCBwcmljZUFnZVNlY29uZHMgfSBmcm9tICIuLi9zcmMvbGliL3B5dGgiOwppbXBvcnQgewogIGNsYWltLAogIGRlY2lkZU91dGNvbWUsCiAgZmV0Y2hEZW1vTWFya2V0LAogIGdldENsaWVudCwKICBvdXRjb21lQmFsYW5jZSwKICByZXNvbHZlUHJpY2VNYXJrZXQsCn0gZnJvbSAiLi4vc3JjL2xpYi9wbS1hbW0iOwppbXBvcnQgeyBnZXRDb25uZWN0aW9uIH0gZnJvbSAiLi4vc3JjL2xpYi9zb2xhbmEiOwppbXBvcnQgeyBnZXRBc3NvY2lhdGVkVG9rZW5BZGRyZXNzIH0gZnJvbSAiQHNvbGFuYS9zcGwtdG9rZW4iOwoKY29uc3Qgc2xlZXAgPSAobXM6IG51bWJlcikgPT4gbmV3IFByb21pc2UoKHIpID0+IHNldFRpbWVvdXQociwgbXMpKTsKCmFzeW5jIGZ1bmN0aW9uIG1haW4oKSB7CiAgY29uc3Qga3AgPSBLZXlwYWlyLmZyb21TZWNyZXRLZXkoCiAgICBVaW50OEFycmF5LmZyb20oCiAgICAgIEpTT04ucGFyc2UoCiAgICAgICAgZnMucmVhZEZpbGVTeW5jKAogICAgICAgICAgcHJvY2Vzcy5lbnYuQlVJTERFUl9XQUxMRVQgfHwKICAgICAgICAgICAgIi9ob21lL2hhdGNoL3dvcmtzcGFjZS9zb2xhbmEtcGVycHMvcG0tYW1tLXF1aWNrc3RhcnQvZGV2bmV0LXdhbGxldC5qc29uIiwKICAgICAgICAgICJ1dGY4IiwKICAgICAgICApLAogICAgICApLAogICAgKSwKICApOwogIGNvbnNvbGUubG9nKCJ3YWxsZXQiLCBrcC5wdWJsaWNLZXkudG9CYXNlNTgoKSk7CiAgY29uc3QgY29ubiA9IGdldENvbm5lY3Rpb24oKTsKICBjb25zdCBjbGllbnQgPSBnZXRDbGllbnQoa3ApOwoKICAvLyAxLiBXYWl0IGZvciB0aGUgbWFya2V0IHRvIGVuZCAob24tY2hhaW4gcHJvZ3JhbSByZWplY3RzIGVhcmx5IHJlc29sdmUpLgogIGxldCBtID0gYXdhaXQgZmV0Y2hEZW1vTWFya2V0KGNsaWVudCk7CiAgaWYgKCFtKSB0aHJvdyBuZXcgRXJyb3IoImRlbW8gbWFya2V0IG5vdCBmb3VuZCIpOwogIGxldCBub3cgPSBNYXRoLmZsb29yKERhdGUubm93KCkgLyAxMDAwKTsKICBjb25zdCBlbmRUcyA9IG0uZW5kVHMudG9OdW1iZXIoKTsKICBjb25zb2xlLmxvZyhgbWFya2V0IGVuZHMgJHtuZXcgRGF0ZShlbmRUcyAqIDEwMDApLnRvSVNPU3RyaW5nKCl9IChpbiAke2VuZFRzIC0gbm93fXMpYCk7CiAgd2hpbGUgKG5vdyA8IGVuZFRzKSB7CiAgICBhd2FpdCBzbGVlcCgxNTAwMCk7CiAgICBub3cgPSBNYXRoLmZsb29yKERhdGUubm93KCkgLyAxMDAwKTsKICB9CiAgY29uc29sZS5sb2coIm1hcmtldCBlbmRlZCwgcHJvY2VlZGluZyB0byBzZXR0bGUiKTsKCiAgLy8gMi4gUmVhZCBQeXRoIHByaWNlLCBhcHBseSB0aGUgc3RyaWtlIHJ1bGUuCiAgY29uc3QgcCA9IGF3YWl0IHJlYWRTb2xQcmljZSgpOwogIGNvbnNvbGUubG9nKAogICAgYHB5dGggU09ML1VTRCAkJHtwLnByaWNlLnRvRml4ZWQoMil9IMKxJCR7cC5jb25mLnRvRml4ZWQoMyl9IHB1Ymxpc2hlZCAke25ldyBEYXRlKHAucHVibGlzaFRpbWUgKiAxMDAwKS50b0lTT1N0cmluZygpfSAoJHtwcmljZUFnZVNlY29uZHMocCl9cyBhZ28pYCwKICApOwogIGNvbnNvbGUubG9nKGBzdHJpa2UgJCR7U1RSSUtFX1VTRH0gLT4gJHtkZWNpZGVPdXRjb21lKHApLnRvVXBwZXJDYXNlKCl9IHdpbnNgKTsKICBjb25zdCBzaWRlID0gZGVjaWRlT3V0Y29tZShwKTsKCiAgLy8gMy4gQmFsYW5jZXMgYmVmb3JlIHJlc29sdmUuCiAgY29uc3QgeWVzQmVmb3JlID0gYXdhaXQgb3V0Y29tZUJhbGFuY2UoY2xpZW50LCBERU1PX01BUktFVCwga3AucHVibGljS2V5LCAieWVzIik7CiAgY29uc3Qgbm9CZWZvcmUgPSBhd2FpdCBvdXRjb21lQmFsYW5jZShjbGllbnQsIERFTU9fTUFSS0VULCBrcC5wdWJsaWNLZXksICJubyIpOwogIGNvbnN0IHVzZGNBdGEgPSBhd2FpdCBnZXRBc3NvY2lhdGVkVG9rZW5BZGRyZXNzKFVTRENfTUlOVCwga3AucHVibGljS2V5KTsKICBjb25zdCB1c2RjQmVmb3JlID0gTnVtYmVyKChhd2FpdCBjb25uLmdldFRva2VuQWNjb3VudEJhbGFuY2UodXNkY0F0YSkpLnZhbHVlLnVpQW1vdW50ID8/IDApOwogIGNvbnNvbGUubG9nKGBiZWZvcmU6IFlFUyAke3llc0JlZm9yZX0gLyBOTyAke25vQmVmb3JlfSAvIG1VU0RDICR7dXNkY0JlZm9yZX1gKTsKCiAgLy8gNC4gUmVzb2x2ZSAoYnVpbGRlciBpcyB0aGUgbWFya2V0IGF1dGhvcml0eSkuCiAgY29uc3QgcmVzb2x2ZVNpZyA9IGF3YWl0IHJlc29sdmVQcmljZU1hcmtldChrcCwgREVNT19NQVJLRVQsIHNpZGUpOwogIGNvbnNvbGUubG9nKGByZXNvbHZlZCAke3NpZGUudG9VcHBlckNhc2UoKX0g4oCUIHR4ICR7cmVzb2x2ZVNpZ31gKTsKICBtID0gYXdhaXQgZmV0Y2hEZW1vTWFya2V0KGNsaWVudCk7CiAgY29uc29sZS5sb2coYHJlc29sdmVkPSR7bSEucmVzb2x2ZWR9IHdpbm5pbmdTaWRlPSR7bSEud2lubmluZ1NpZGV9ICgxPVlFUywgMj1OTylgKTsKCiAgLy8gNS4gQ2xhaW0gKGJ1cm5zIGFsbCBZRVMrTk8sIHBheXMgMSBtVVNEQyBwZXIgd2lubmluZyB0b2tlbikuCiAgY29uc3QgY2xhaW1TaWcgPSBhd2FpdCBjbGFpbShrcCwgREVNT19NQVJLRVQpOwogIGNvbnNvbGUubG9nKGBjbGFpbWVkIOKAlCB0eCAke2NsYWltU2lnfWApOwogIGNvbnN0IHVzZGNBZnRlciA9IE51bWJlcigoYXdhaXQgY29ubi5nZXRUb2tlbkFjY291bnRCYWxhbmNlKHVzZGNBdGEpKS52YWx1ZS51aUFtb3VudCA/PyAwKTsKICBjb25zdCB5ZXNBZnRlciA9IGF3YWl0IG91dGNvbWVCYWxhbmNlKGNsaWVudCwgREVNT19NQVJLRVQsIGtwLnB1YmxpY0tleSwgInllcyIpOwogIGNvbnN0IG5vQWZ0ZXIgPSBhd2FpdCBvdXRjb21lQmFsYW5jZShjbGllbnQsIERFTU9fTUFSS0VULCBrcC5wdWJsaWNLZXksICJubyIpOwogIGNvbnNvbGUubG9nKGBhZnRlcjogWUVTICR7eWVzQWZ0ZXJ9IC8gTk8gJHtub0FmdGVyfSAvIG1VU0RDICR7dXNkY0FmdGVyfSAoZGVsdGEgJHt1c2RjQWZ0ZXIgLSB1c2RjQmVmb3JlfSlgKTsKICBjb25zb2xlLmxvZygiSU1QTDAyIFNFVFRMRSBURVNUIFBBU1NFRCIpOwp9CgptYWluKCkuY2F0Y2goKGUpID0+IHsKICBjb25zb2xlLmVycm9yKGUpOwogIHByb2Nlc3MuZXhpdCgxKTsKfSk7Cg==
+// Implementation 02 settle test (run AFTER the market ends ~03:24 CST):
+// exercises the app's own settle + claim code paths — readSolPrice,
+// decideOutcome, resolvePriceMarket, claim — using the builder wallet
+// (the market authority). The builder wallet is NOT in the repo; this
+// script reads it from ../pm-amm-quickstart/devnet-wallet.json
+// (devnet only, never committed).
+import fs from "fs";
+import { Keypair, PublicKey } from "@solana/web3.js";
+import { DEMO_MARKET, STRIKE_USD, USDC_MINT } from "../src/lib/config";
+import { readSolPrice, priceAgeSeconds } from "../src/lib/pyth";
+import {
+  claim,
+  decideOutcome,
+  fetchDemoMarket,
+  getClient,
+  outcomeBalance,
+  resolvePriceMarket,
+} from "../src/lib/pm-amm";
+import { getConnection } from "../src/lib/solana";
+import { getAssociatedTokenAddress } from "@solana/spl-token";
+
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+async function main() {
+  const kp = Keypair.fromSecretKey(
+    Uint8Array.from(
+      JSON.parse(
+        fs.readFileSync(
+          process.env.BUILDER_WALLET ||
+            "/home/hatch/workspace/solana-perps/pm-amm-quickstart/devnet-wallet.json",
+          "utf8",
+        ),
+      ),
+    ),
+  );
+  console.log("wallet", kp.publicKey.toBase58());
+  const conn = getConnection();
+  const client = getClient(kp);
+
+  // 1. Wait for the market to end (on-chain program rejects early resolve).
+  let m = await fetchDemoMarket(client);
+  if (!m) throw new Error("demo market not found");
+  let now = Math.floor(Date.now() / 1000);
+  const endTs = m.endTs.toNumber();
+  console.log(`market ends ${new Date(endTs * 1000).toISOString()} (in ${endTs - now}s)`);
+  while (now < endTs) {
+    await sleep(15000);
+    now = Math.floor(Date.now() / 1000);
+  }
+  console.log("market ended, proceeding to settle");
+
+  // 2. Read Pyth price, apply the strike rule.
+  const p = await readSolPrice();
+  console.log(
+    `pyth SOL/USD $${p.price.toFixed(2)} ±$${p.conf.toFixed(3)} published ${new Date(p.publishTime * 1000).toISOString()} (${priceAgeSeconds(p)}s ago)`,
+  );
+  console.log(`strike $${STRIKE_USD} -> ${decideOutcome(p).toUpperCase()} wins`);
+  const side = decideOutcome(p);
+
+  // 3. Balances before resolve.
+  const yesBefore = await outcomeBalance(client, DEMO_MARKET, kp.publicKey, "yes");
+  const noBefore = await outcomeBalance(client, DEMO_MARKET, kp.publicKey, "no");
+  const usdcAta = await getAssociatedTokenAddress(USDC_MINT, kp.publicKey);
+  const usdcBefore = Number((await conn.getTokenAccountBalance(usdcAta)).value.uiAmount ?? 0);
+  console.log(`before: YES ${yesBefore} / NO ${noBefore} / mUSDC ${usdcBefore}`);
+
+  // 4. Resolve (builder is the market authority).
+  const resolveSig = await resolvePriceMarket(kp, DEMO_MARKET, side);
+  console.log(`resolved ${side.toUpperCase()} — tx ${resolveSig}`);
+  m = await fetchDemoMarket(client);
+  console.log(`resolved=${m!.resolved} winningSide=${m!.winningSide} (1=YES, 2=NO)`);
+
+  // 5. Claim (burns all YES+NO, pays 1 mUSDC per winning token).
+  const claimSig = await claim(kp, DEMO_MARKET);
+  console.log(`claimed — tx ${claimSig}`);
+  const usdcAfter = Number((await conn.getTokenAccountBalance(usdcAta)).value.uiAmount ?? 0);
+  const yesAfter = await outcomeBalance(client, DEMO_MARKET, kp.publicKey, "yes");
+  const noAfter = await outcomeBalance(client, DEMO_MARKET, kp.publicKey, "no");
+  console.log(`after: YES ${yesAfter} / NO ${noAfter} / mUSDC ${usdcAfter} (delta ${usdcAfter - usdcBefore})`);
+  console.log("IMPL02 SETTLE TEST PASSED");
+}
+
+main().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});
