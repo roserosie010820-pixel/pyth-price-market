@@ -15,7 +15,7 @@ Binary prediction market on Solana devnet, settled by Pyth price. Built on pm-AM
 
 ## Live demo
 
-**Live demo URL: pending — Vercel deployment is blocked on login.** The Vercel connector in this environment is not connected (checked 2026-12-08 05:30 CST: `vercel status` → `not_connected`, connection requires the user at `https://agent.meta.ai/connectors/connect/vercel`). No account was created and no token was requested. Once Vercel is connected, deploy this repo (Next.js, no build env needed — it falls back to the public devnet RPC) and the URL goes here. Until then, run it locally: `npm install && npm run dev` → http://localhost:3000.
+**Live demo:** https://pyth-price-market.vercel.app — deployed 2026-12-08 16:46 CST, production. Run it locally: `npm install && npm run dev` → http://localhost:3000.
 
 **Demo video:** [`docs/demo.mp4`](docs/demo.mp4) (100 s, H.264 + AAC, narrated in English with real TTS voice) — recorded 2026-12-08 ~06:00 CST against the local `next start` build. It walks the wedge (Pyth settles, not a person), the full loop (build → trade → settle → claim, all five transactions), and the settlement rule (strike $60.50, Pyth $59.63 → NO wins). No Vercel URL shots in this cut — the Vercel link was not available when recorded; if it lands in time, the opening/closing URL shots will be re-recorded.
 
