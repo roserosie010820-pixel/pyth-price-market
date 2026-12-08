@@ -1,1 +1,69 @@
-aW1wb3J0IHsgUHVibGljS2V5IH0gZnJvbSAiQHNvbGFuYS93ZWIzLmpzIjsKaW1wb3J0IHsgUFlUSF9SRUNFSVZFUl9QUk9HUkFNLCBQWVRIX1NPTF9VU0RfRkVFRCwgUFlUSF9TT0xfVVNEX0ZFRURfSUQgfSBmcm9tICIuL2NvbmZpZyI7CmltcG9ydCB7IGdldENvbm5lY3Rpb24gfSBmcm9tICIuL3NvbGFuYSI7CgpleHBvcnQgaW50ZXJmYWNlIFB5dGhQcmljZSB7CiAgLyoqIEh1bWFuIHByaWNlLCBlLmcuIDYwLjUxIGZvciBTT0wvVVNELiAqLwogIHByaWNlOiBudW1iZXI7CiAgLyoqICsvLSBjb25maWRlbmNlIGludGVydmFsLCBodW1hbiB1bml0cy4gKi8KICBjb25mOiBudW1iZXI7CiAgLyoqIEV4cG9uZW50IGZyb20gdGhlIGZlZWQgKHVzdWFsbHkgLTgpLiAqLwogIGV4cG86IG51bWJlcjsKICAvKiogVW5peCB0aW1lc3RhbXAgKHNlY29uZHMpIHRoZSBwcmljZSB3YXMgcHVibGlzaGVkLiAqLwogIHB1Ymxpc2hUaW1lOiBudW1iZXI7CiAgLyoqIEZlZWQgSUQgaGV4IGVtYmVkZGVkIGluIHRoZSBhY2NvdW50IOKAlCBtdXN0IGVxdWFsIFBZVEhfU09MX1VTRF9GRUVEX0lELiAqLwogIGZlZWRJZDogc3RyaW5nOwogIC8qKiBSYXcgcHJpY2UgaW50ZWdlciBhcyBwdWJsaXNoZWQuICovCiAgcmF3UHJpY2U6IGJpZ2ludDsKfQoKZXhwb3J0IGNvbnN0IFBZVEhfRkVFRF9BQ0NPVU5UID0gbmV3IFB1YmxpY0tleShQWVRIX1NPTF9VU0RfRkVFRCk7CgovKioKICogUGFyc2UgYSBQeXRoIENvcmUgUHJpY2VVcGRhdGVWMiBhY2NvdW50IChvd25lZCBieSB0aGUgcmVjZWl2ZXIgcHJvZ3JhbSkuCiAqIExheW91dDogZGlzY3JpbWluYXRvciAoOCkgfCB3cml0ZUF1dGhvcml0eSAoMzIpIHwgdmVyaWZpY2F0aW9uTGV2ZWwgKDEpCiAqIHwgUHJpY2VGZWVkTWVzc2FnZTogZmVlZElkICgzMikgfCBwcmljZSBpNjQgfCBjb25mIHU2NCB8IGV4cG9uZW50IGkzMiB8CiAqIHB1Ymxpc2hUaW1lIGk2NCB8IHByZXZQcmljZSBpNjQgfCBwcmV2Q29uZiB1NjQgfCBwcmV2UHVibGlzaFRpbWUgaTY0IHwgLi4uCiAqIEFsbCBpbnRlZ2VycyBsaXR0bGUtZW5kaWFuLiBWZXJpZmllZCBhZ2FpbnN0IHRoZSBsaXZlIGRldm5ldCBhY2NvdW50CiAqIDIwMjYtMTItMDggMDI6MzUgQ1NUIChwcmljZSAkNjAuNTEsIGV4cG8gLTgsIGZyZXNoIHB1Ymxpc2ggdGltZSkuCiAqLwpleHBvcnQgZnVuY3Rpb24gcGFyc2VQcmljZVVwZGF0ZVYyKGRhdGE6IEJ1ZmZlcik6IFB5dGhQcmljZSB7CiAgaWYgKGRhdGEubGVuZ3RoIDwgMTAxKSB0aHJvdyBuZXcgRXJyb3IoYFB5dGggYWNjb3VudCB0b28gc2hvcnQ6ICR7ZGF0YS5sZW5ndGh9IGJ5dGVzYCk7CiAgY29uc3Qgb2ZmID0gOCArIDMyICsgMTsKICBjb25zdCBmZWVkSWQgPSBCdWZmZXIuZnJvbShkYXRhLnN1YmFycmF5KG9mZiwgb2ZmICsgMzIpKS50b1N0cmluZygiaGV4Iik7CiAgY29uc3QgcmF3UHJpY2UgPSBkYXRhLnJlYWRCaWdJbnQ2NExFKG9mZiArIDMyKTsKICBjb25zdCByYXdDb25mID0gZGF0YS5yZWFkQmlnVUludDY0TEUob2ZmICsgNDApOwogIGNvbnN0IGV4cG8gPSBkYXRhLnJlYWRJbnQzMkxFKG9mZiArIDQ4KTsKICBjb25zdCBwdWJsaXNoVGltZSA9IE51bWJlcihkYXRhLnJlYWRCaWdJbnQ2NExFKG9mZiArIDUyKSk7CiAgY29uc3Qgc2NhbGUgPSAxMCAqKiBleHBvOwogIHJldHVybiB7CiAgICBwcmljZTogTnVtYmVyKHJhd1ByaWNlKSAqIHNjYWxlLAogICAgY29uZjogTnVtYmVyKHJhd0NvbmYpICogc2NhbGUsCiAgICBleHBvLAogICAgcHVibGlzaFRpbWUsCiAgICBmZWVkSWQsCiAgICByYXdQcmljZSwKICB9Owp9CgovKiogUmVhZCB0aGUgbGl2ZSBTT0wvVVNEIHByaWNlIGZyb20gdGhlIFB5dGggQ29yZSBmZWVkIGFjY291bnQgb24gZGV2bmV0LiAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gcmVhZFNvbFByaWNlKCk6IFByb21pc2U8UHl0aFByaWNlPiB7CiAgY29uc3QgY29ubiA9IGdldENvbm5lY3Rpb24oKTsKICBjb25zdCBpbmZvID0gYXdhaXQgY29ubi5nZXRBY2NvdW50SW5mbyhQWVRIX0ZFRURfQUNDT1VOVCk7CiAgaWYgKCFpbmZvKSB0aHJvdyBuZXcgRXJyb3IoYG5vIFB5dGggZmVlZCBhY2NvdW50IGF0ICR7UFlUSF9TT0xfVVNEX0ZFRUR9YCk7CiAgaWYgKGluZm8ub3duZXIudG9CYXNlNTgoKSAhPT0gUFlUSF9SRUNFSVZFUl9QUk9HUkFNKSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoCiAgICAgIGBQeXRoIGZlZWQgYWNjb3VudCBvd25lciBpcyAke2luZm8ub3duZXIudG9CYXNlNTgoKX0sIG5vdCB0aGUgUHl0aCByZWNlaXZlciBwcm9ncmFtYCwKICAgICk7CiAgfQogIGNvbnN0IHAgPSBwYXJzZVByaWNlVXBkYXRlVjIoQnVmZmVyLmZyb20oaW5mby5kYXRhKSk7CiAgaWYgKHAuZmVlZElkICE9PSBQWVRIX1NPTF9VU0RfRkVFRF9JRCkgewogICAgdGhyb3cgbmV3IEVycm9yKGBQeXRoIGZlZWQgSUQgbWlzbWF0Y2g6ICR7cC5mZWVkSWR9IChleHBlY3RlZCBTT0wvVVNEKWApOwogIH0KICByZXR1cm4gcDsKfQoKLyoqIEFnZSBvZiB0aGUgcHJpY2UgaW4gc2Vjb25kcyAodnMgbG9jYWwgY2xvY2spLiAqLwpleHBvcnQgZnVuY3Rpb24gcHJpY2VBZ2VTZWNvbmRzKHA6IFB5dGhQcmljZSk6IG51bWJlciB7CiAgcmV0dXJuIE1hdGguZmxvb3IoRGF0ZS5ub3coKSAvIDEwMDApIC0gcC5wdWJsaXNoVGltZTsKfQo=
+import { PublicKey } from "@solana/web3.js";
+import { PYTH_RECEIVER_PROGRAM, PYTH_SOL_USD_FEED, PYTH_SOL_USD_FEED_ID } from "./config";
+import { getConnection } from "./solana";
+
+export interface PythPrice {
+  /** Human price, e.g. 60.51 for SOL/USD. */
+  price: number;
+  /** +/- confidence interval, human units. */
+  conf: number;
+  /** Exponent from the feed (usually -8). */
+  expo: number;
+  /** Unix timestamp (seconds) the price was published. */
+  publishTime: number;
+  /** Feed ID hex embedded in the account — must equal PYTH_SOL_USD_FEED_ID. */
+  feedId: string;
+  /** Raw price integer as published. */
+  rawPrice: bigint;
+}
+
+export const PYTH_FEED_ACCOUNT = new PublicKey(PYTH_SOL_USD_FEED);
+
+/**
+ * Parse a Pyth Core PriceUpdateV2 account (owned by the receiver program).
+ * Layout: discriminator (8) | writeAuthority (32) | verificationLevel (1)
+ * | PriceFeedMessage: feedId (32) | price i64 | conf u64 | exponent i32 |
+ * publishTime i64 | prevPrice i64 | prevConf u64 | prevPublishTime i64 | ...
+ * All integers little-endian. Verified against the live devnet account
+ * 2026-12-08 02:35 CST (price $60.51, expo -8, fresh publish time).
+ */
+export function parsePriceUpdateV2(data: Buffer): PythPrice {
+  if (data.length < 101) throw new Error(`Pyth account too short: ${data.length} bytes`);
+  const off = 8 + 32 + 1;
+  const feedId = Buffer.from(data.subarray(off, off + 32)).toString("hex");
+  const rawPrice = data.readBigInt64LE(off + 32);
+  const rawConf = data.readBigUInt64LE(off + 40);
+  const expo = data.readInt32LE(off + 48);
+  const publishTime = Number(data.readBigInt64LE(off + 52));
+  const scale = 10 ** expo;
+  return {
+    price: Number(rawPrice) * scale,
+    conf: Number(rawConf) * scale,
+    expo,
+    publishTime,
+    feedId,
+    rawPrice,
+  };
+}
+
+/** Read the live SOL/USD price from the Pyth Core feed account on devnet. */
+export async function readSolPrice(): Promise<PythPrice> {
+  const conn = getConnection();
+  const info = await conn.getAccountInfo(PYTH_FEED_ACCOUNT);
+  if (!info) throw new Error(`no Pyth feed account at ${PYTH_SOL_USD_FEED}`);
+  if (info.owner.toBase58() !== PYTH_RECEIVER_PROGRAM) {
+    throw new Error(
+      `Pyth feed account owner is ${info.owner.toBase58()}, not the Pyth receiver program`,
+    );
+  }
+  const p = parsePriceUpdateV2(Buffer.from(info.data));
+  if (p.feedId !== PYTH_SOL_USD_FEED_ID) {
+    throw new Error(`Pyth feed ID mismatch: ${p.feedId} (expected SOL/USD)`);
+  }
+  return p;
+}
+
+/** Age of the price in seconds (vs local clock). */
+export function priceAgeSeconds(p: PythPrice): number {
+  return Math.floor(Date.now() / 1000) - p.publishTime;
+}
