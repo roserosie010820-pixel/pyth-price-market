@@ -1,1 +1,62 @@
-Ly8gSW1wbGVtZW50YXRpb24gMDIgc21va2UgdGVzdCAocnVuIEJFRk9SRSB0aGUgbWFya2V0IGVuZHMgfjAzOjI0IENTVCk6Ci8vIGV4ZXJjaXNlcyB0aGUgYXBwJ3Mgb3duIGxpYiBjb2RlIHBhdGhzIOKAlCByZWFkU29sUHJpY2UsIGJ1eSAoTk8gc2lkZSksCi8vIGZldGNoRGVtb01hcmtldCDigJQgdXNpbmcgdGhlIGJ1aWxkZXIgd2FsbGV0IGZyb20gdGhlIHF1aWNrc3RhcnQgZGlyLgovLyBUaGUgYnVpbGRlciB3YWxsZXQgaXMgTk9UIGluIHRoZSByZXBvOyB0aGlzIHNjcmlwdCByZWFkcyBpdCBmcm9tCi8vIC4uL3BtLWFtbS1xdWlja3N0YXJ0L2Rldm5ldC13YWxsZXQuanNvbiAoZGV2bmV0IG9ubHksIG5ldmVyIGNvbW1pdHRlZCkuCmltcG9ydCBmcyBmcm9tICJmcyI7CmltcG9ydCB7IEtleXBhaXIsIFB1YmxpY0tleSB9IGZyb20gIkBzb2xhbmEvd2ViMy5qcyI7CmltcG9ydCB7IERFTU9fTUFSS0VUIH0gZnJvbSAiLi4vc3JjL2xpYi9jb25maWciOwppbXBvcnQgeyByZWFkU29sUHJpY2UgfSBmcm9tICIuLi9zcmMvbGliL3B5dGgiOwppbXBvcnQgewogIGJ1eSwKICBmZXRjaERlbW9NYXJrZXQsCiAgZ2V0Q2xpZW50LAogIG1hcmtldFN0YXRlLAogIG91dGNvbWVCYWxhbmNlLAp9IGZyb20gIi4uL3NyYy9saWIvcG0tYW1tIjsKCmFzeW5jIGZ1bmN0aW9uIG1haW4oKSB7CiAgY29uc3Qga3AgPSBLZXlwYWlyLmZyb21TZWNyZXRLZXkoCiAgICBVaW50OEFycmF5LmZyb20oCiAgICAgIEpTT04ucGFyc2UoCiAgICAgICAgZnMucmVhZEZpbGVTeW5jKAogICAgICAgICAgcHJvY2Vzcy5lbnYuQlVJTERFUl9XQUxMRVQgfHwKICAgICAgICAgICAgIi9ob21lL2hhdGNoL3dvcmtzcGFjZS9zb2xhbmEtcGVycHMvcG0tYW1tLXF1aWNrc3RhcnQvZGV2bmV0LXdhbGxldC5qc29uIiwKICAgICAgICAgICJ1dGY4IiwKICAgICAgICApLAogICAgICApLAogICAgKSwKICApOwogIGNvbnNvbGUubG9nKCJ3YWxsZXQiLCBrcC5wdWJsaWNLZXkudG9CYXNlNTgoKSk7CgogIC8vIDEuIFB5dGggcHJpY2UgcmVhZCAoYXBwJ3Mgb3duIHB5dGgudHMpCiAgY29uc3QgcCA9IGF3YWl0IHJlYWRTb2xQcmljZSgpOwogIGNvbnNvbGUubG9nKAogICAgYHB5dGggU09ML1VTRCAkJHtwLnByaWNlLnRvRml4ZWQoMil9IMKxJCR7cC5jb25mLnRvRml4ZWQoMyl9IGV4cG8gJHtwLmV4cG99IHB1Ymxpc2hlZCAke25ldyBEYXRlKHAucHVibGlzaFRpbWUgKiAxMDAwKS50b0lTT1N0cmluZygpfSBmZWVkSWQgJHtwLmZlZWRJZC5zbGljZSgwLCAxMil94oCmYCwKICApOwoKICAvLyAyLiBEZW1vIG1hcmtldCByZWFkIChhcHAncyBvd24gcG0tYW1tLnRzKQogIGNvbnN0IGNsaWVudCA9IGdldENsaWVudChrcCk7CiAgY29uc3QgbSA9IGF3YWl0IGZldGNoRGVtb01hcmtldChjbGllbnQpOwogIGlmICghbSkgdGhyb3cgbmV3IEVycm9yKCJkZW1vIG1hcmtldCBub3QgZm91bmQiKTsKICBjb25zb2xlLmxvZygKICAgIGBtYXJrZXQgWUVTICR7KG1hcmtldFN0YXRlKG0pLnllc1ByaWNlICogMTAwKS50b0ZpeGVkKDIpfSUgZW5kcyAke25ldyBEYXRlKG0uZW5kVHMudG9OdW1iZXIoKSAqIDEwMDApLnRvSVNPU3RyaW5nKCl9IHJlc29sdmVkPSR7bS5yZXNvbHZlZH1gLAogICk7CiAgY29uc29sZS5sb2coCiAgICBgYmFsYW5jZXM6IFlFUyAke2F3YWl0IG91dGNvbWVCYWxhbmNlKGNsaWVudCwgREVNT19NQVJLRVQsIGtwLnB1YmxpY0tleSwgInllcyIpfSAvIE5PICR7YXdhaXQgb3V0Y29tZUJhbGFuY2UoY2xpZW50LCBERU1PX01BUktFVCwga3AucHVibGljS2V5LCAibm8iKX1gLAogICk7CgogIC8vIDMuIEJ1eSBOTyB3aXRoIDIgbVVTREMgdmlhIHRoZSBhcHAncyBidXkoKSAoaXggKyBwb2xsaW5nLCBub3Qgc2VuZEFuZENvbmZpcm0pCiAgY29uc3Qgc2lnID0gYXdhaXQgYnV5KGtwLCBERU1PX01BUktFVCwgIm5vIiwgMik7CiAgY29uc29sZS5sb2coYGJvdWdodCAyIG1VU0RDIE5PIOKAlCB0eCAke3NpZ31gKTsKICBjb25zdCBtMiA9IGF3YWl0IGZldGNoRGVtb01hcmtldChjbGllbnQpOwogIGNvbnNvbGUubG9nKAogICAgYGFmdGVyIGJ1eTogWUVTICR7KG1hcmtldFN0YXRlKG0yISkueWVzUHJpY2UgKiAxMDApLnRvRml4ZWQoMil9JSB8IE5PIGJhbGFuY2UgJHthd2FpdCBvdXRjb21lQmFsYW5jZShjbGllbnQsIERFTU9fTUFSS0VULCBrcC5wdWJsaWNLZXksICJubyIpfWAsCiAgKTsKICBjb25zb2xlLmxvZygiSU1QTDAyIFNNT0tFIFRFU1QgUEFTU0VEIik7Cn0KCm1haW4oKS5jYXRjaCgoZSkgPT4gewogIGNvbnNvbGUuZXJyb3IoZSk7CiAgcHJvY2Vzcy5leGl0KDEpOwp9KTsK
+// Implementation 02 smoke test (run BEFORE the market ends ~03:24 CST):
+// exercises the app's own lib code paths — readSolPrice, buy (NO side),
+// fetchDemoMarket — using the builder wallet from the quickstart dir.
+// The builder wallet is NOT in the repo; this script reads it from
+// ../pm-amm-quickstart/devnet-wallet.json (devnet only, never committed).
+import fs from "fs";
+import { Keypair, PublicKey } from "@solana/web3.js";
+import { DEMO_MARKET } from "../src/lib/config";
+import { readSolPrice } from "../src/lib/pyth";
+import {
+  buy,
+  fetchDemoMarket,
+  getClient,
+  marketState,
+  outcomeBalance,
+} from "../src/lib/pm-amm";
+
+async function main() {
+  const kp = Keypair.fromSecretKey(
+    Uint8Array.from(
+      JSON.parse(
+        fs.readFileSync(
+          process.env.BUILDER_WALLET ||
+            "/home/hatch/workspace/solana-perps/pm-amm-quickstart/devnet-wallet.json",
+          "utf8",
+        ),
+      ),
+    ),
+  );
+  console.log("wallet", kp.publicKey.toBase58());
+
+  // 1. Pyth price read (app's own pyth.ts)
+  const p = await readSolPrice();
+  console.log(
+    `pyth SOL/USD $${p.price.toFixed(2)} ±$${p.conf.toFixed(3)} expo ${p.expo} published ${new Date(p.publishTime * 1000).toISOString()} feedId ${p.feedId.slice(0, 12)}…`,
+  );
+
+  // 2. Demo market read (app's own pm-amm.ts)
+  const client = getClient(kp);
+  const m = await fetchDemoMarket(client);
+  if (!m) throw new Error("demo market not found");
+  console.log(
+    `market YES ${(marketState(m).yesPrice * 100).toFixed(2)}% ends ${new Date(m.endTs.toNumber() * 1000).toISOString()} resolved=${m.resolved}`,
+  );
+  console.log(
+    `balances: YES ${await outcomeBalance(client, DEMO_MARKET, kp.publicKey, "yes")} / NO ${await outcomeBalance(client, DEMO_MARKET, kp.publicKey, "no")}`,
+  );
+
+  // 3. Buy NO with 2 mUSDC via the app's buy() (ix + polling, not sendAndConfirm)
+  const sig = await buy(kp, DEMO_MARKET, "no", 2);
+  console.log(`bought 2 mUSDC NO — tx ${sig}`);
+  const m2 = await fetchDemoMarket(client);
+  console.log(
+    `after buy: YES ${(marketState(m2!).yesPrice * 100).toFixed(2)}% | NO balance ${await outcomeBalance(client, DEMO_MARKET, kp.publicKey, "no")}`,
+  );
+  console.log("IMPL02 SMOKE TEST PASSED");
+}
+
+main().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});
