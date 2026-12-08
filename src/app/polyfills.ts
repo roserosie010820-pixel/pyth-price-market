@@ -1,1 +1,12 @@
-Ly8gQnVmZmVyIHBvbHlmaWxsIGZvciB0aGUgYnJvd3Nlci4gQGFuY2hvci1sYW5nL2NvcmUgaXMgQ29tbW9uSlMgYW5kIHRoZQovLyBTb2xhbmEgc3RhY2sgZXhwZWN0cyBCdWZmZXI7IGltcG9ydCB0aGlzIEZJUlNULCBiZWZvcmUgYW55IGFwcCBjb2RlLgppbXBvcnQgeyBCdWZmZXIgfSBmcm9tICJidWZmZXIiOwoKaWYgKHR5cGVvZiB3aW5kb3cgIT09ICJ1bmRlZmluZWQiICYmICEod2luZG93IGFzIHVua25vd24gYXMgeyBCdWZmZXI/OiB1bmtub3duIH0pLkJ1ZmZlcikgewogICh3aW5kb3cgYXMgdW5rbm93biBhcyB7IEJ1ZmZlcjogdHlwZW9mIEJ1ZmZlciB9KS5CdWZmZXIgPSBCdWZmZXI7Cn0KaWYgKHR5cGVvZiBnbG9iYWxUaGlzICE9PSAidW5kZWZpbmVkIiAmJiAhKGdsb2JhbFRoaXMgYXMgdW5rbm93biBhcyB7IEJ1ZmZlcj86IHVua25vd24gfSkuQnVmZmVyKSB7CiAgKGdsb2JhbFRoaXMgYXMgdW5rbm93biBhcyB7IEJ1ZmZlcjogdHlwZW9mIEJ1ZmZlciB9KS5CdWZmZXIgPSBCdWZmZXI7Cn0KCmV4cG9ydCB7fTsK
+// Buffer polyfill for the browser. @anchor-lang/core is CommonJS and the
+// Solana stack expects Buffer; import this FIRST, before any app code.
+import { Buffer } from "buffer";
+
+if (typeof window !== "undefined" && !(window as unknown as { Buffer?: unknown }).Buffer) {
+  (window as unknown as { Buffer: typeof Buffer }).Buffer = Buffer;
+}
+if (typeof globalThis !== "undefined" && !(globalThis as unknown as { Buffer?: unknown }).Buffer) {
+  (globalThis as unknown as { Buffer: typeof Buffer }).Buffer = Buffer;
+}
+
+export {};
