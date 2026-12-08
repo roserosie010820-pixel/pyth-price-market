@@ -1,1 +1,18 @@
-aW1wb3J0ICIuL3BvbHlmaWxscyI7CmltcG9ydCB0eXBlIHsgTWV0YWRhdGEgfSBmcm9tICJuZXh0IjsKCmV4cG9ydCBjb25zdCBtZXRhZGF0YTogTWV0YWRhdGEgPSB7CiAgdGl0bGU6ICJQeXRoIFByaWNlIE1hcmtldCDigJQgYmluYXJ5IHByZWRpY3Rpb24gbWFya2V0IG9uIFNvbGFuYSBkZXZuZXQiLAogIGRlc2NyaXB0aW9uOgogICAgIkJpbmFyeSBwcmVkaWN0aW9uIG1hcmtldCBzZXR0bGVkIGJ5IFB5dGggcHJpY2UuIEJ1aWx0IG9uIHBtLUFNTTogY3JlYXRlIGEgbWFya2V0LCB0cmFkZSBZRVMvTk8gaW4gb25lIGNsaWNrLCBzZXR0bGUgYW5kIGNsYWltLiBEZXZuZXQgb25seS4iLAp9OwoKZXhwb3J0IGRlZmF1bHQgZnVuY3Rpb24gUm9vdExheW91dCh7IGNoaWxkcmVuIH06IHsgY2hpbGRyZW46IFJlYWN0LlJlYWN0Tm9kZSB9KSB7CiAgcmV0dXJuICgKICAgIDxodG1sIGxhbmc9ImVuIj4KICAgICAgPGJvZHkgc3R5bGU9e3sgZm9udEZhbWlseTogInN5c3RlbS11aSwgc2Fucy1zZXJpZiIsIG1hcmdpbjogMCwgYmFja2dyb3VuZDogIiMwYjBlMTQiLCBjb2xvcjogIiNlNmU5ZWYiIH19PgogICAgICAgIHtjaGlsZHJlbn0KICAgICAgPC9ib2R5PgogICAgPC9odG1sPgogICk7Cn0K
+import "./polyfills";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Pyth Price Market — binary prediction market on Solana devnet",
+  description:
+    "Binary prediction market settled by Pyth price. Built on pm-AMM: create a market, trade YES/NO in one click, settle and claim. Devnet only.",
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <body style={{ fontFamily: "system-ui, sans-serif", margin: 0, background: "#0b0e14", color: "#e6e9ef" }}>
+        {children}
+      </body>
+    </html>
+  );
+}
