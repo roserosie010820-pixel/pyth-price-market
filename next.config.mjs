@@ -1,1 +1,9 @@
-LyoqIEB0eXBlIHtpbXBvcnQoJ25leHQnKS5OZXh0Q29uZmlnfSAqLwpjb25zdCBuZXh0Q29uZmlnID0gewogIHdlYnBhY2s6IChjb25maWcpID0+IHsKICAgIGNvbmZpZy5yZXNvbHZlLmZhbGxiYWNrID0geyAuLi5jb25maWcucmVzb2x2ZS5mYWxsYmFjaywgZnM6IGZhbHNlIH07CiAgICByZXR1cm4gY29uZmlnOwogIH0sCn07CgpleHBvcnQgZGVmYXVsdCBuZXh0Q29uZmlnOwo=
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  webpack: (config) => {
+    config.resolve.fallback = { ...config.resolve.fallback, fs: false };
+    return config;
+  },
+};
+
+export default nextConfig;
