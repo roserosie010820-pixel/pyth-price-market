@@ -1,1 +1,76 @@
-aW1wb3J0IHsgUHVibGljS2V5IH0gZnJvbSAiQHNvbGFuYS93ZWIzLmpzIjsKCi8vIHBtLUFNTSBBbmNob3IgcHJvZ3JhbSAoZGV2bmV0IGFuZCBtYWlubmV0IHNoYXJlIHRoaXMgcHJvZ3JhbSBJRCkuCmV4cG9ydCBjb25zdCBQUk9HUkFNX0lEID0gbmV3IFB1YmxpY0tleSgKICAiR1YxRk1HSFJZQmpRTGFnaEU1Zm5HdVlDdUNjcGR0M0dENXhFWDNUd04xNnkiLAopOwoKLy8gRGV2bmV0IG1vY2sgVVNEQyAobVVTREMpLCA2IGRlY2ltYWxzLgpleHBvcnQgY29uc3QgVVNEQ19NSU5UID0gbmV3IFB1YmxpY0tleSgKICAiM1dROGhDcVROd2pyaDhXekUyWHlvWm9VcmQxbWlQY3dXZk1rbUZQVU1FV1oiLAopOwoKZXhwb3J0IGNvbnN0IEZBVUNFVF9VUkwgPSAiaHR0cHM6Ly9wbS1hbW0tZGV2bmV0LnZlcmNlbC5hcHAvYXBpL2ZhdWNldCI7CmV4cG9ydCBjb25zdCBSRUZFUkVOQ0VfQVBQID0gImh0dHBzOi8vcG0tYW1tLWRldm5ldC52ZXJjZWwuYXBwIjsKCi8vIFB5dGggQ29yZSAocmVjZWl2ZXIgcmVjNUVLTUdnNk14WllhTWR5QmZnd3A0ZDVyQjlUMVZRSDVwSnY1THRGSikgcHJpY2UKLy8gZmVlZCBhY2NvdW50IGZvciBTT0wvVVNEIG9uIGRldm5ldCwgZGVyaXZlZCBmcm9tIHRoZSBmZWVkIElECi8vIDB4ZWYwZDhiNmZkYTJjZWJhNDFkYTE1ZDQwOTVkMWRhMzkyYTBkMmY4ZWQwYzZjN2JjMGY0Y2ZhYzhjMjgwYjU2ZAovLyB3aXRoIHNlZWRzIFt1MTYgTEUgc2hhcmQgMCwgZmVlZElkXSB1bmRlciB0aGUgcHVzaC1vcmFjbGUgcHJvZ3JhbQovLyBweXRoV1Nuc3dWVWQxMm9acGVGUDhlOUNWYUVxSmcyNWcxVnRjMmJpUnNULgovLyBWRVJJRklFRCAyMDI2LTEyLTA4IDAyOjM1IENTVDogYWNjb3VudCBleGlzdHMgb24gZGV2bmV0LCBvd25lciBpcyB0aGUKLy8gUHl0aCByZWNlaXZlciBwcm9ncmFtLCBlbWJlZGRlZCBmZWVkIElEIG1hdGNoZXMgU09ML1VTRCwgcHJpY2UgJDYwLjUxCi8vIChleHBvIC04KSwgcHVibGlzaGVkIDIwMjYtMTItMDdUMTg6MzM6MjZaICh+MSBtaW4gYmVmb3JlIHRoZSBjaGVjaykuCi8vIFRoZSBvbGQgdmFsdWUgaGVyZSAoIkpCdTFBTDRvYkJjQ01xS0JCeGhwV0NOVXQxMzZidkozb2dKNWhPUTF3RzlKZCIpIHdhcwovLyBJTlZBTElEICg0NSBjaGFycywgY29udGFpbnMgJzAnLydPJyDigJQgbm90IGJhc2U1OCk7IHRoZSBkZXZuZXQgUlBDCi8vIHJlamVjdGVkIGl0IHdpdGggIldyb25nU2l6ZSIuIE5ldmVyIHVzZSBpdC4KZXhwb3J0IGNvbnN0IFBZVEhfU09MX1VTRF9GRUVEID0gIjdVVmltZmZ4cjlvdzF1WFl4c3I0TEhBY1Y1OG1Memhtd2FlS3ZKMXBqTGlFIjsKZXhwb3J0IGNvbnN0IFBZVEhfU09MX1VTRF9GRUVEX0lEID0KICAiZWYwZDhiNmZkYTJjZWJhNDFkYTE1ZDQwOTVkMWRhMzkyYTBkMmY4ZWQwYzZjN2JjMGY0Y2ZhYzhjMjgwYjU2ZCI7CmV4cG9ydCBjb25zdCBQWVRIX1JFQ0VJVkVSX1BST0dSQU0gPSAicmVjNUVLTUdnNk14WllhTWR5QmZnd3A0ZDVyQjlUMVZRSDVwSnY1THRGSiI7CgovKioKICogVGhlIGRlbW8gbWFya2V0LCBidWlsdCBieSB0aGUgcXVpY2tzdGFydCAoaW1wbCAwMSwgR2F0ZSAxKS4gVGhlIGFwcCB1c2VzCiAqIFRISVMgbWFya2V0IG9ubHkg4oCUIGl0IG5ldmVyIGNyZWF0ZXMgYSBuZXcgb25lIChncm91cC1sZWFkZXIgcnVsZSkuCiAqIEJ1aWx0IDIwMjYtMTItMDggMDI6MjQgQ1NULCA1MCBtVVNEQyBzZWVkLCAxIGggZHVyYXRpb24sIGVuZHMgfjAzOjI0IENTVC4KICogQnVpbGQgdHggNHhwWU4yUFpla2lZMzJReVhaV0NEWENTd3JiTHFHNHoyamdjb2s0RzFyNlhDMXVpeTFNTnJ0RHpjaVRtTk5Oc282ZHBwZWM2bVVOU3JuakU0R2FxY1ZTUi4KICovCmV4cG9ydCBjb25zdCBERU1PX01BUktFVCA9IG5ldyBQdWJsaWNLZXkoCiAgIko3VmJWNG1icTFWODRlV29XN0M0SkU5MnlBN3N2WDhhazloQ1VBNjJOVGhaIiwKKTsKCi8qKgogKiBTZXR0bGVtZW50IHJ1bGUgKGxvY2tlZCAyMDI2LTEyLTA4IDAyOjM1IENTVCwgQkVGT1JFIHRoZSBtYXJrZXQgZW5kcyBhdAogKiB+MDM6MjQg4oCUIHRoZSBzdHJpa2Ugd2FzIGZpeGVkIHdoaWxlIHRoZSBtYXJrZXQgd2FzIHN0aWxsIGxpdmUsIHNvIGl0CiAqIGNhbm5vdCBiZSBwaWNrZWQgYWZ0ZXIgc2VlaW5nIHRoZSBlbmQgcHJpY2UpLgogKiBZRVMgd2lucyBpZmYgdGhlIFB5dGggU09ML1VTRCBwcmljZSByZWFkIGF0IHJlc29sdXRpb24gKGZpcnN0IHJlYWQgYXQgb3IKICogYWZ0ZXIgZW5kVHMpIGlzID49IFNUUklLRV9VU0QuIFRoZSBxdWlja3N0YXJ0IG1hcmtldCBoYXMgbm8gYnVpbHQtaW4KICogdGhyZXNob2xkLCBzbyB0aGlzIHJ1bGUgaXMgZGVmaW5lZCBieSB0aGUgYXBwIGFuZCBzaG93biBpbiB0aGUgVUkgKwogKiBSRUFETUUg4oCUIGl0IGlzIG5vdCBjbGFpbWVkIHRvIGJlIHBhcnQgb2YgdGhlIG1hcmtldCBpdHNlbGYuCiAqIFN0cmlrZSA9ICQ2MC41MCwgdGhlIFB5dGggcHJpY2UgKH4kNjAuNTEpIHJvdW5kZWQgdG8gdGhlIG5lYXJlc3QgJDAuNTAKICogYXQgcnVsZS1kZWZpbml0aW9uIHRpbWU6IGEgZmFpciBjb2luIGZsaXAgYWdhaW5zdCB0aGUgbGl2ZSBwcmljZS4KICovCmV4cG9ydCBjb25zdCBTVFJJS0VfVVNEID0gNjAuNTsKCi8vIFN3YXAgZmVlIG9uIHRoZSBVU0RDIGxlZyAocG0tQU1NIHRha2VzIDIlKTsgcXVvdGluZyBtdXN0IGFjY291bnQgZm9yIGl0LgpleHBvcnQgY29uc3QgU1dBUF9GRUVfQlBTID0gMjAwOwpleHBvcnQgY29uc3QgU0xJUFBBR0VfQlBTID0gMTAwOwoKLyoqCiAqIFJQQyBlbmRwb2ludC4gUHJpb3JpdHk6IGV4cGxpY2l0IE5FWFRfUFVCTElDX1NPTEFOQV9SUENfVVJMLCB0aGVuIEhlbGl1cwogKiBkZXZuZXQgd2l0aCBIRUxJVVNfQVBJX0tFWSwgdGhlbiB0aGUgcHVibGljIGRldm5ldCBSUEMuCiAqIFRoZSBIZWxpdXMga2V5IGxpdmVzIG9ubHkgaW4gLmVudi5sb2NhbCDigJQgbmV2ZXIgaW4gdGhlIHJlcG8uCiAqLwpleHBvcnQgZnVuY3Rpb24gZ2V0UnBjVXJsKCk6IHN0cmluZyB7CiAgY29uc3Qgb3ZlcnJpZGUgPSBwcm9jZXNzLmVudi5ORVhUX1BVQkxJQ19TT0xBTkFfUlBDX1VSTDsKICBpZiAob3ZlcnJpZGUpIHJldHVybiBvdmVycmlkZTsKICBjb25zdCBrZXkgPQogICAgcHJvY2Vzcy5lbnYuSEVMSVVTX0FQSV9LRVkgfHwgcHJvY2Vzcy5lbnYuTkVYVF9QVUJMSUNfSEVMSVVTX0FQSV9LRVk7CiAgaWYgKGtleSkgcmV0dXJuIGBodHRwczovL2Rldm5ldC5oZWxpdXMtcnBjLmNvbS8/YXBpLWtleT0ke2tleX1gOwogIHJldHVybiAiaHR0cHM6Ly9hcGkuZGV2bmV0LnNvbGFuYS5jb20iOwp9CgovKiogVHJ1ZSB3aGVuIHRoZSBhcHAgaXMgdGFsa2luZyB0byBIZWxpdXMgKG1ldGVyZWQsIDEwIHJlcS9zKSB2cyBwdWJsaWMgUlBDLiAqLwpleHBvcnQgZnVuY3Rpb24gaXNIZWxpdXNScGMoKTogYm9vbGVhbiB7CiAgcmV0dXJuIGdldFJwY1VybCgpLmluY2x1ZGVzKCJoZWxpdXMtcnBjLmNvbSIpOwp9Cg==
+import { PublicKey } from "@solana/web3.js";
+
+// pm-AMM Anchor program (devnet and mainnet share this program ID).
+export const PROGRAM_ID = new PublicKey(
+  "GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y",
+);
+
+// Devnet mock USDC (mUSDC), 6 decimals.
+export const USDC_MINT = new PublicKey(
+  "3WQ8hCqTNwjrh8WzE2XyoZoUrd1miPcwWfMkmFPUMEWZ",
+);
+
+export const FAUCET_URL = "https://pm-amm-devnet.vercel.app/api/faucet";
+export const REFERENCE_APP = "https://pm-amm-devnet.vercel.app";
+
+// Pyth Core (receiver rec5EKMGg6MxZYaMdyBfgwp4d5rB9T1VQH5pJv5LtFJ) price
+// feed account for SOL/USD on devnet, derived from the feed ID
+// 0xef0d8b6fda2ceba41da15d4095d1da392a0d2f8ed0c6c7bc0f4cfac8c280b56d
+// with seeds [u16 LE shard 0, feedId] under the push-oracle program
+// pythWSnswVUd12oZpeFP8e9CVaEqJg25g1Vtc2biRsT.
+// VERIFIED 2026-12-08 02:35 CST: account exists on devnet, owner is the
+// Pyth receiver program, embedded feed ID matches SOL/USD, price $60.51
+// (expo -8), published 2026-12-07T18:33:26Z (~1 min before the check).
+// The old value here ("JBu1AL4obBcCMqKBBxhpWCNUt136bvJ3ogJ5hOQ1wG9Jd") was
+// INVALID (45 chars, contains '0'/'O' — not base58); the devnet RPC
+// rejected it with "WrongSize". Never use it.
+export const PYTH_SOL_USD_FEED = "7UVimffxr9ow1uXYxsr4LHAcV58mLzhmwaeKvJ1pjLiE";
+export const PYTH_SOL_USD_FEED_ID =
+  "ef0d8b6fda2ceba41da15d4095d1da392a0d2f8ed0c6c7bc0f4cfac8c280b56d";
+export const PYTH_RECEIVER_PROGRAM = "rec5EKMGg6MxZYaMdyBfgwp4d5rB9T1VQH5pJv5LtFJ";
+
+/**
+ * The demo market, built by the quickstart (impl 01, Gate 1). The app uses
+ * THIS market only — it never creates a new one (group-leader rule).
+ * Built 2026-12-08 02:24 CST, 50 mUSDC seed, 1 h duration, ends ~03:24 CST.
+ * Build tx 4xpYN2PZekiY32QyXZWCDXCSwrbLqG4z2jgcok4G1r6XC1uiy1MNrtDzciTmNNNso6dppec6mUNSrnjE4GaqcVSR.
+ */
+export const DEMO_MARKET = new PublicKey(
+  "J7VbV4mbq1V84eWoW7C4JE92yA7svX8ak9hCUA62NThZ",
+);
+
+/**
+ * Settlement rule (locked 2026-12-08 02:35 CST, BEFORE the market ends at
+ * ~03:24 — the strike was fixed while the market was still live, so it
+ * cannot be picked after seeing the end price).
+ * YES wins iff the Pyth SOL/USD price read at resolution (first read at or
+ * after endTs) is >= STRIKE_USD. The quickstart market has no built-in
+ * threshold, so this rule is defined by the app and shown in the UI +
+ * README — it is not claimed to be part of the market itself.
+ * Strike = $60.50, the Pyth price (~$60.51) rounded to the nearest $0.50
+ * at rule-definition time: a fair coin flip against the live price.
+ */
+export const STRIKE_USD = 60.5;
+
+// Swap fee on the USDC leg (pm-AMM takes 2%); quoting must account for it.
+export const SWAP_FEE_BPS = 200;
+export const SLIPPAGE_BPS = 100;
+
+/**
+ * RPC endpoint. Priority: explicit NEXT_PUBLIC_SOLANA_RPC_URL, then Helius
+ * devnet with HELIUS_API_KEY, then the public devnet RPC.
+ * The Helius key lives only in .env.local — never in the repo.
+ */
+export function getRpcUrl(): string {
+  const override = process.env.NEXT_PUBLIC_SOLANA_RPC_URL;
+  if (override) return override;
+  const key =
+    process.env.HELIUS_API_KEY || process.env.NEXT_PUBLIC_HELIUS_API_KEY;
+  if (key) return `https://devnet.helius-rpc.com/?api-key=${key}`;
+  return "https://api.devnet.solana.com";
+}
+
+/** True when the app is talking to Helius (metered, 10 req/s) vs public RPC. */
+export function isHeliusRpc(): boolean {
+  return getRpcUrl().includes("helius-rpc.com");
+}
