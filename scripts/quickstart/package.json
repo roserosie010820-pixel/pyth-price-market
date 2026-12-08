@@ -1,1 +1,15 @@
-ewogICJuYW1lIjogInBtLWFtbS1xdWlja3N0YXJ0LWRldm5ldCIsCiAgInByaXZhdGUiOiB0cnVlLAogICJkZXNjcmlwdGlvbiI6ICJaZXJvIHRvIGEgbGl2ZSBwbS1BTU0gbWFya2V0IG9uIFNvbGFuYSBkZXZuZXQgaW4gb25lIGNvbW1hbmQuIiwKICAibWFpbiI6ICJpbmRleC5janMiLAogICJzY3JpcHRzIjogewogICAgInN0YXJ0IjogIm5vZGUgaW5kZXguY2pzIgogIH0sCiAgImRlcGVuZGVuY2llcyI6IHsKICAgICJAYW5jaG9yLWxhbmcvY29yZSI6ICJeMS4wLjAiLAogICAgIkBwbS1hbW0vc2RrIjogIl4wLjIuMCIsCiAgICAiQHNvbGFuYS9zcGwtdG9rZW4iOiAiXjAuNC4wIiwKICAgICJAc29sYW5hL3dlYjMuanMiOiAiXjEuOTguMCIKICB9Cn0K
+{
+  "name": "pm-amm-quickstart-devnet",
+  "private": true,
+  "description": "Zero to a live pm-AMM market on Solana devnet in one command.",
+  "main": "index.cjs",
+  "scripts": {
+    "start": "node index.cjs"
+  },
+  "dependencies": {
+    "@anchor-lang/core": "^1.0.0",
+    "@pm-amm/sdk": "^0.2.0",
+    "@solana/spl-token": "^0.4.0",
+    "@solana/web3.js": "^1.98.0"
+  }
+}
