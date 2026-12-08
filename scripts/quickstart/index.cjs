@@ -1,1 +1,159 @@
-Ly8gcG0tQU1NIGRldm5ldCBxdWlja3N0YXJ0IOKAlCB6ZXJvIHRvIGEgbGl2ZSBtYXJrZXQgaW4gb25lIGNvbW1hbmQuCi8vCi8vICAgbnBtIGluc3RhbGwgJiYgbm9kZSBpbmRleC5janMKLy8gICAoZGVwczogQHBtLWFtbS9zZGsgQHNvbGFuYS93ZWIzLmpzIEBhbmNob3ItbGFuZy9jb3JlIEBzb2xhbmEvc3BsLXRva2VuKQovLwovLyAxLiBsb2FkcyAob3IgY3JlYXRlcykgYSBsb2NhbCBkZXZuZXQga2V5cGFpcjogLi9kZXZuZXQtd2FsbGV0Lmpzb24KLy8gMi4gY2xhaW1zIDEsMDAwIG1VU0RDIGZyb20gdGhlIGZhdWNldCBBUEkgaWYgdGhlIHdhbGxldCBoYXMgPCA1MCBtVVNEQwovLyAgICAoZHVyaW5nIGV2ZW50cyB0aGUgZmF1Y2V0IGFsc28gZHJpcHMgZGV2bmV0IFNPTCBmb3IgZmVlcykKLy8gMy4gZmFsbHMgYmFjayB0byBhIHB1YmxpYyBkZXZuZXQgU09MIGFpcmRyb3AgaWYgdGhlIHdhbGxldCBzdGlsbCBoYXMgPCAwLjA1IFNPTAovLyA0LiBjcmVhdGVzIGEgYmluYXJ5IG1hcmtldCBzZWVkZWQgd2l0aCA1MCBtVVNEQyBvZiBsaXF1aWRpdHkKLy8gNS4gYnV5cyBZRVMgd2l0aCA1IG1VU0RDLCB3aXRoIGEgcmVhbCBzbGlwcGFnZSBib3VuZAovLyA2LiBwcmludHMgdGhlIHByaWNlIGFuZCBhIGxpbmsgdG8gdGhlIG1hcmtldCBpbiB0aGUgcmVmZXJlbmNlIGFwcAovLwovLyBDb21tb25KUyBvbiBwdXJwb3NlOiBAYW5jaG9yLWxhbmcvY29yZSBpcyBDSlMsIHNvIHRoZSBTREsncyBFU00gYnVpbGQgZmFpbHMKLy8gdW5kZXIgcmF3IE5vZGUgKG5hbWVkIGBCTmAgaW1wb3J0KS4gVXNlIHJlcXVpcmUoKSwgb3IgYSBidW5kbGVyLgoKY29uc3QgZnMgPSByZXF1aXJlKCJmcyIpOwpjb25zdCB7IENvbm5lY3Rpb24sIEtleXBhaXIsIFB1YmxpY0tleSwgTEFNUE9SVFNfUEVSX1NPTCB9ID0gcmVxdWlyZSgiQHNvbGFuYS93ZWIzLmpzIik7CmNvbnN0IHsgQW5jaG9yUHJvdmlkZXIsIFdhbGxldCB9ID0gcmVxdWlyZSgiQGFuY2hvci1sYW5nL2NvcmUiKTsKY29uc3QgeyBnZXRBc3NvY2lhdGVkVG9rZW5BZGRyZXNzU3luYyB9ID0gcmVxdWlyZSgiQHNvbGFuYS9zcGwtdG9rZW4iKTsKY29uc3QgeyBQbUFtbUNsaWVudCB9ID0gcmVxdWlyZSgiQHBtLWFtbS9zZGsiKTsKY29uc3QgeyBpODBmNDhUb051bWJlciwgcHJpY2VGcm9tUmVzZXJ2ZXMsIGVzdGltYXRlU3dhcE91dHB1dCB9ID0gcmVxdWlyZSgiQHBtLWFtbS9zZGsvbWF0aCIpOwoKY29uc3QgUlBDID0gcHJvY2Vzcy5lbnYuUlBDX1VSTCB8fCAiaHR0cHM6Ly9hcGkuZGV2bmV0LnNvbGFuYS5jb20iOwpjb25zdCBBUFAgPSAiaHR0cHM6Ly9wbS1hbW0tZGV2bmV0LnZlcmNlbC5hcHAiOwpjb25zdCBQUk9HUkFNX0lEID0gbmV3IFB1YmxpY0tleSgiR1YxRk1HSFJZQmpRTGFnaEU1Zm5HdVlDdUNjcGR0M0dENXhFWDNUd04xNnkiKTsKY29uc3QgVVNEQ19NSU5UID0gbmV3IFB1YmxpY0tleSgiM1dROGhDcVROd2pyaDhXekUyWHlvWm9VcmQxbWlQY3dXZk1rbUZQVU1FV1oiKTsgLy8gZGV2bmV0IG1vY2sgVVNEQyAobVVTREMpLCA2IGRwCmNvbnN0IFdBTExFVF9GSUxFID0gcHJvY2Vzcy5lbnYuV0FMTEVUIHx8ICIuL2Rldm5ldC13YWxsZXQuanNvbiI7Cgpjb25zdCBzbGVlcCA9IChtcykgPT4gbmV3IFByb21pc2UoKHIpID0+IHNldFRpbWVvdXQociwgbXMpKTsKCmZ1bmN0aW9uIGxvYWRXYWxsZXQoKSB7CiAgaWYgKGZzLmV4aXN0c1N5bmMoV0FMTEVUX0ZJTEUpKSB7CiAgICByZXR1cm4gS2V5cGFpci5mcm9tU2VjcmV0S2V5KFVpbnQ4QXJyYXkuZnJvbShKU09OLnBhcnNlKGZzLnJlYWRGaWxlU3luYyhXQUxMRVRfRklMRSwgInV0ZjgiKSkpKTsKICB9CiAgY29uc3Qga3AgPSBLZXlwYWlyLmdlbmVyYXRlKCk7CiAgZnMud3JpdGVGaWxlU3luYyhXQUxMRVRfRklMRSwgSlNPTi5zdHJpbmdpZnkoQXJyYXkuZnJvbShrcC5zZWNyZXRLZXkpKSk7CiAgY29uc29sZS5sb2coYGNyZWF0ZWQgJHtXQUxMRVRfRklMRX0gKGRldm5ldCBvbmx5IOKAlCBuZXZlciByZXVzZSBvbiBtYWlubmV0KWApOwogIHJldHVybiBrcDsKfQoKYXN5bmMgZnVuY3Rpb24gZW5zdXJlU29sKGNvbm4sIHB1YmtleSkgewogIGNvbnN0IGJhbCA9IGF3YWl0IGNvbm4uZ2V0QmFsYW5jZShwdWJrZXkpOwogIGlmIChiYWwgPj0gMC4wNSAqIExBTVBPUlRTX1BFUl9TT0wpIHJldHVybiBiYWw7CiAgY29uc29sZS5sb2coInJlcXVlc3RpbmcgYSBkZXZuZXQgU09MIGFpcmRyb3DigKYiKTsKICB0cnkgewogICAgY29uc3Qgc2lnID0gYXdhaXQgY29ubi5yZXF1ZXN0QWlyZHJvcChwdWJrZXksIDEgKiBMQU1QT1JUU19QRVJfU09MKTsKICAgIGF3YWl0IGNvbm4uY29uZmlybVRyYW5zYWN0aW9uKHNpZywgImNvbmZpcm1lZCIpOwogIH0gY2F0Y2ggKGUpIHsKICAgIGNvbnNvbGUuZXJyb3IoCiAgICAgIGBcbmFpcmRyb3AgcmVmdXNlZCAoJHtlLm1lc3NhZ2Uuc3BsaXQoIlxuIilbMF19KS5cbmAgKwogICAgICAgIGBQdWJsaWMgZGV2bmV0IGFpcmRyb3BzIGFyZSByYXRlLWxpbWl0ZWQgcGVyIElQLiBHZXQgU09MIGFub3RoZXIgd2F5LCB0aGVuIHJlLXJ1bjpcbmAgKwogICAgICAgIGAgIC0gaHR0cHM6Ly9mYXVjZXQuc29sYW5hLmNvbSAgKHBhc3RlICR7cHVia2V5LnRvQmFzZTU4KCl9KVxuYCArCiAgICAgICAgYCAgLSBhc2sgdGhlIGhhY2thdGhvbiBvcmdhbmlzZXJzIC8gYSBuZWlnaGJvdXIgZm9yIDAuMiBkZXZuZXQgU09MXG5gLAogICAgKTsKICAgIHByb2Nlc3MuZXhpdCgxKTsKICB9CiAgcmV0dXJuIGNvbm4uZ2V0QmFsYW5jZShwdWJrZXkpOwp9Cgphc3luYyBmdW5jdGlvbiB1c2RjQmFsYW5jZShjb25uLCBvd25lcikgewogIGNvbnN0IGF0YSA9IGdldEFzc29jaWF0ZWRUb2tlbkFkZHJlc3NTeW5jKFVTRENfTUlOVCwgb3duZXIpOwogIHRyeSB7CiAgICByZXR1cm4gTnVtYmVyKChhd2FpdCBjb25uLmdldFRva2VuQWNjb3VudEJhbGFuY2UoYXRhKSkudmFsdWUudWlBbW91bnQpOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIDA7IC8vIG5vIHRva2VuIGFjY291bnQgeWV0CiAgfQp9Cgphc3luYyBmdW5jdGlvbiBlbnN1cmVVc2RjKGNvbm4sIG93bmVyKSB7CiAgaWYgKChhd2FpdCB1c2RjQmFsYW5jZShjb25uLCBvd25lcikpID49IDUwKSByZXR1cm47CiAgY29uc29sZS5sb2coImNsYWltaW5nIDEsMDAwIG1VU0RDIGZyb20gdGhlIGZhdWNldOKApiIpOwogIGNvbnN0IHJlcyA9IGF3YWl0IGZldGNoKGAke0FQUH0vYXBpL2ZhdWNldGAsIHsKICAgIG1ldGhvZDogIlBPU1QiLAogICAgaGVhZGVyczogeyAiY29udGVudC10eXBlIjogImFwcGxpY2F0aW9uL2pzb24iIH0sCiAgICBib2R5OiBKU09OLnN0cmluZ2lmeSh7IHdhbGxldDogb3duZXIudG9CYXNlNTgoKSB9KSwKICB9KTsKICBjb25zdCBib2R5ID0gYXdhaXQgcmVzLmpzb24oKTsKICBpZiAoIXJlcy5vaykgewogICAgY29uc29sZS5lcnJvcihgZmF1Y2V0ICR7cmVzLnN0YXR1c306ICR7Ym9keS5lcnJvcn1gKTsKICAgIHByb2Nlc3MuZXhpdCgxKTsKICB9CiAgYXdhaXQgY29ubi5jb25maXJtVHJhbnNhY3Rpb24oYm9keS5zaWduYXR1cmUsICJjb25maXJtZWQiKTsKICBpZiAoYm9keS5zb2wpIGNvbnNvbGUubG9nKGBmYXVjZXQgYWxzbyBzZW50ICR7Ym9keS5zb2x9IGRldm5ldCBTT0xgKTsKfQoKLyoqCiAqIEN1cnJlbnQgWUVTIHByaWNlICsgTF9lZmYsIHdpdGggcmVzZXJ2ZXMgcmVzY2FsZWQgdG8gbm93LiBTdG9yZWQgcmVzZXJ2ZXMgZGF0ZQogKiBmcm9tIGBsYXN0QWNjcnVhbFRzYCwgYW5kIGV2ZXJ5IHN3YXAgYWNjcnVlcyBmaXJzdCwgc28gcXVvdGluZyB0aGVtIGFnYWluc3QKICogdG9kYXkncyBMX2VmZiBvdmVyLXByb21pc2VzIChieSAxNS04MCUgb24gYSBtYXJrZXQgaWRsZSBmb3IgYSBkYXkpLgogKiBGb3IgZXhhY3QgcXVvdGVzIGluIGFsbCA2IGRpcmVjdGlvbnMsIHVzZSBleGFtcGxlcy9oZWxwZXJzL3BtLWFtbS1oZWxwZXJzLnRzLgogKi8KZnVuY3Rpb24gbWFya2V0U3RhdGUobSkgewogIGNvbnN0IG5vdyA9IE1hdGguZmxvb3IoRGF0ZS5ub3coKSAvIDEwMDApOwogIGNvbnN0IGVuZFRzID0gbS5lbmRUcy50b051bWJlcigpOwogIGNvbnN0IGxaZXJvID0gaTgwZjQ4VG9OdW1iZXIobS5sWmVybyk7CiAgY29uc3QgbEVmZiA9IGxaZXJvICogTWF0aC5zcXJ0KE1hdGgubWF4KGVuZFRzIC0gbm93LCAxKSk7CiAgY29uc3QgbExhc3QgPSBsWmVybyAqIE1hdGguc3FydChNYXRoLm1heChlbmRUcyAtIG0ubGFzdEFjY3J1YWxUcy50b051bWJlcigpLCAxKSk7CiAgY29uc3QgeCA9IGk4MGY0OFRvTnVtYmVyKG0ucmVzZXJ2ZVllcykgKiAobEVmZiAvIGxMYXN0KTsKICBjb25zdCB5ID0gaTgwZjQ4VG9OdW1iZXIobS5yZXNlcnZlTm8pICogKGxFZmYgLyBsTGFzdCk7CiAgcmV0dXJuIHsgeCwgeSwgbEVmZiwgcHJpY2U6IHByaWNlRnJvbVJlc2VydmVzKHgsIHksIGxFZmYpIH07Cn0KCmFzeW5jIGZ1bmN0aW9uIG1haW4oKSB7CiAgY29uc3QgY29ubiA9IG5ldyBDb25uZWN0aW9uKFJQQywgImNvbmZpcm1lZCIpOwogIGNvbnN0IGtwID0gbG9hZFdhbGxldCgpOwogIGNvbnNvbGUubG9nKGB3YWxsZXQgICR7a3AucHVibGljS2V5LnRvQmFzZTU4KCl9YCk7CgogIGF3YWl0IGVuc3VyZVVzZGMoY29ubiwga3AucHVibGljS2V5KTsKICBjb25zdCBzb2wgPSBhd2FpdCBlbnN1cmVTb2woY29ubiwga3AucHVibGljS2V5KTsKICBjb25zb2xlLmxvZygKICAgIGBiYWxhbmNlICR7KHNvbCAvIExBTVBPUlRTX1BFUl9TT0wpLnRvRml4ZWQoMyl9IFNPTCDCtyAke2F3YWl0IHVzZGNCYWxhbmNlKGNvbm4sIGtwLnB1YmxpY0tleSl9IG1VU0RDYCwKICApOwoKICBjb25zdCBwcm92aWRlciA9IG5ldyBBbmNob3JQcm92aWRlcihjb25uLCBuZXcgV2FsbGV0KGtwKSwgeyBjb21taXRtZW50OiAiY29uZmlybWVkIiB9KTsKICBjb25zdCBjbGllbnQgPSBQbUFtbUNsaWVudC5mcm9tUHJvdmlkZXIocHJvdmlkZXIsIFBST0dSQU1fSUQsIFVTRENfTUlOVCk7CgogIC8vIE1hcmtldHMgbmVlZCBhIGR1cmF0aW9uIG9mIGF0IGxlYXN0IDMwMCBzIChlbmZvcmNlZCBvbi1jaGFpbikuCiAgY29uc3QgeyBtYXJrZXRJZCwgbWFya2V0UGRhIH0gPSBhd2FpdCBjbGllbnQuc2VuZC5jcmVhdGVNYXJrZXQoewogICAgbmFtZTogYFF1aWNrc3RhcnQgJHtuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCkuc2xpY2UoMCwgMTYpfWAsIC8vIG5hbWU6IDEuLjY0IGJ5dGVzCiAgICBkdXJhdGlvblNlY3M6IDM2MDAsCiAgICBpbml0aWFsUHJpY2VCcHM6IDUwMDAsIC8vIDUwJSBZRVMKICAgIGRlcG9zaXRVc2RjOiA1MCwgLy8gaHVtYW4gdW5pdHMKICB9KTsKICBjb25zdCBtYXJrZXQgPSBuZXcgUHVibGljS2V5KG1hcmtldFBkYSk7CiAgY29uc29sZS5sb2coYG1hcmtldCAgJHttYXJrZXRQZGF9YCk7CgogIGxldCBtID0gYXdhaXQgY2xpZW50LmZldGNoTWFya2V0KG1hcmtldCk7CiAgY29uc3QgYmVmb3JlID0gbWFya2V0U3RhdGUobSk7CiAgY29uc29sZS5sb2coYFlFUyAgICAgJHsoYmVmb3JlLnByaWNlICogMTAwKS50b0ZpeGVkKDIpfSVgKTsKCiAgLy8gQnV5IFlFUyB3aXRoIDUgbVVTREMuIHN3YXAoKSB0YWtlcyBSQVcgNi1kcCB1bml0cy4gVGhlIDIlIGZlZSBjb21lcyBvZmYgdGhlCiAgLy8gVVNEQyBsZWcgYW5kIGVzdGltYXRlU3dhcE91dHB1dCBpcyBmZWUtdW5hd2FyZSwgc28gcXVvdGUgb24gOTglIG9mIHRoZSBpbnB1dAogIC8vIGFuZCBhY2NlcHQgMSUgc2xpcHBhZ2Ugb24gdG9wLgogIGNvbnN0IGFtb3VudEluID0gNV8wMDBfMDAwOwogIGNvbnN0IHsgb3V0cHV0IH0gPSBlc3RpbWF0ZVN3YXBPdXRwdXQoYmVmb3JlLngsIGJlZm9yZS55LCBiZWZvcmUubEVmZiwgYW1vdW50SW4gKiAwLjk4LCAieWVzIik7CiAgY29uc3QgbWluT3V0ID0gTWF0aC5mbG9vcihvdXRwdXQgKiAwLjk5KTsKICBhd2FpdCBjbGllbnQuc2VuZC5zd2FwKG1hcmtldCwgInVzZGNUb1llcyIsIGFtb3VudEluLCBtaW5PdXQpOwoKICBhd2FpdCBzbGVlcCgxMDAwKTsKICBtID0gYXdhaXQgY2xpZW50LmZldGNoTWFya2V0KG1hcmtldCk7CiAgY29uc3QgeWVzID0gYXdhaXQgY29ubi5nZXRUb2tlbkFjY291bnRCYWxhbmNlKAogICAgZ2V0QXNzb2NpYXRlZFRva2VuQWRkcmVzc1N5bmMoY2xpZW50Lnllc01pbnQobWFya2V0KSwga3AucHVibGljS2V5KSwKICApOwogIGNvbnNvbGUubG9nKAogICAgYGJvdWdodCAgJHt5ZXMudmFsdWUudWlBbW91bnRTdHJpbmd9IFlFUyBmb3IgNSBtVVNEQyDihpIgWUVTIG5vdyAkeyhtYXJrZXRTdGF0ZShtKS5wcmljZSAqIDEwMCkudG9GaXhlZCgyKX0lYCwKICApOwogIGNvbnNvbGUubG9nKAogICAgYFxub3BlbiBpdDogJHtBUFB9L21hcmtldC8ke21hcmtldElkfSAgICh0aGUgYXBwIHJvdXRlcyBieSBudW1lcmljIG1hcmtldElkLCBub3QgdGhlIFBEQSlgLAogICk7CiAgY29uc29sZS5sb2coCiAgICBgeW91IGFyZSB0aGlzIG1hcmtldCdzIGF1dGhvcml0eTogcmVzb2x2ZSBpdCBhZnRlciBpdCBlbmRzIHdpdGggY2xpZW50LnNlbmQucmVzb2x2ZU1hcmtldChtYXJrZXQsICJ5ZXMiIHwgIm5vIilgLAogICk7Cn0KCm1haW4oKS5jYXRjaCgoZSkgPT4gewogIGNvbnNvbGUuZXJyb3IoZSk7CiAgcHJvY2Vzcy5leGl0KDEpOwp9KTsK
+// pm-AMM devnet quickstart — zero to a live market in one command.
+//
+//   npm install && node index.cjs
+//   (deps: @pm-amm/sdk @solana/web3.js @anchor-lang/core @solana/spl-token)
+//
+// 1. loads (or creates) a local devnet keypair: ./devnet-wallet.json
+// 2. claims 1,000 mUSDC from the faucet API if the wallet has < 50 mUSDC
+//    (during events the faucet also drips devnet SOL for fees)
+// 3. falls back to a public devnet SOL airdrop if the wallet still has < 0.05 SOL
+// 4. creates a binary market seeded with 50 mUSDC of liquidity
+// 5. buys YES with 5 mUSDC, with a real slippage bound
+// 6. prints the price and a link to the market in the reference app
+//
+// CommonJS on purpose: @anchor-lang/core is CJS, so the SDK's ESM build fails
+// under raw Node (named `BN` import). Use require(), or a bundler.
+
+const fs = require("fs");
+const { Connection, Keypair, PublicKey, LAMPORTS_PER_SOL } = require("@solana/web3.js");
+const { AnchorProvider, Wallet } = require("@anchor-lang/core");
+const { getAssociatedTokenAddressSync } = require("@solana/spl-token");
+const { PmAmmClient } = require("@pm-amm/sdk");
+const { i80f48ToNumber, priceFromReserves, estimateSwapOutput } = require("@pm-amm/sdk/math");
+
+const RPC = process.env.RPC_URL || "https://api.devnet.solana.com";
+const APP = "https://pm-amm-devnet.vercel.app";
+const PROGRAM_ID = new PublicKey("GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y");
+const USDC_MINT = new PublicKey("3WQ8hCqTNwjrh8WzE2XyoZoUrd1miPcwWfMkmFPUMEWZ"); // devnet mock USDC (mUSDC), 6 dp
+const WALLET_FILE = process.env.WALLET || "./devnet-wallet.json";
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+function loadWallet() {
+  if (fs.existsSync(WALLET_FILE)) {
+    return Keypair.fromSecretKey(Uint8Array.from(JSON.parse(fs.readFileSync(WALLET_FILE, "utf8"))));
+  }
+  const kp = Keypair.generate();
+  fs.writeFileSync(WALLET_FILE, JSON.stringify(Array.from(kp.secretKey)));
+  console.log(`created ${WALLET_FILE} (devnet only — never reuse on mainnet)`);
+  return kp;
+}
+
+async function ensureSol(conn, pubkey) {
+  const bal = await conn.getBalance(pubkey);
+  if (bal >= 0.05 * LAMPORTS_PER_SOL) return bal;
+  console.log("requesting a devnet SOL airdrop…");
+  try {
+    const sig = await conn.requestAirdrop(pubkey, 1 * LAMPORTS_PER_SOL);
+    await conn.confirmTransaction(sig, "confirmed");
+  } catch (e) {
+    console.error(
+      `\nairdrop refused (${e.message.split("\n")[0]}).\n` +
+        `Public devnet airdrops are rate-limited per IP. Get SOL another way, then re-run:\n` +
+        `  - https://faucet.solana.com  (paste ${pubkey.toBase58()})\n` +
+        `  - ask the hackathon organisers / a neighbour for 0.2 devnet SOL\n`,
+    );
+    process.exit(1);
+  }
+  return conn.getBalance(pubkey);
+}
+
+async function usdcBalance(conn, owner) {
+  const ata = getAssociatedTokenAddressSync(USDC_MINT, owner);
+  try {
+    return Number((await conn.getTokenAccountBalance(ata)).value.uiAmount);
+  } catch {
+    return 0; // no token account yet
+  }
+}
+
+async function ensureUsdc(conn, owner) {
+  if ((await usdcBalance(conn, owner)) >= 50) return;
+  console.log("claiming 1,000 mUSDC from the faucet…");
+  const res = await fetch(`${APP}/api/faucet`, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ wallet: owner.toBase58() }),
+  });
+  const body = await res.json();
+  if (!res.ok) {
+    console.error(`faucet ${res.status}: ${body.error}`);
+    process.exit(1);
+  }
+  await conn.confirmTransaction(body.signature, "confirmed");
+  if (body.sol) console.log(`faucet also sent ${body.sol} devnet SOL`);
+}
+
+/**
+ * Current YES price + L_eff, with reserves rescaled to now. Stored reserves date
+ * from `lastAccrualTs`, and every swap accrues first, so quoting them against
+ * today's L_eff over-promises (by 15-80% on a market idle for a day).
+ * For exact quotes in all 6 directions, use examples/helpers/pm-amm-helpers.ts.
+ */
+function marketState(m) {
+  const now = Math.floor(Date.now() / 1000);
+  const endTs = m.endTs.toNumber();
+  const lZero = i80f48ToNumber(m.lZero);
+  const lEff = lZero * Math.sqrt(Math.max(endTs - now, 1));
+  const lLast = lZero * Math.sqrt(Math.max(endTs - m.lastAccrualTs.toNumber(), 1));
+  const x = i80f48ToNumber(m.reserveYes) * (lEff / lLast);
+  const y = i80f48ToNumber(m.reserveNo) * (lEff / lLast);
+  return { x, y, lEff, price: priceFromReserves(x, y, lEff) };
+}
+
+async function main() {
+  const conn = new Connection(RPC, "confirmed");
+  const kp = loadWallet();
+  console.log(`wallet  ${kp.publicKey.toBase58()}`);
+
+  await ensureUsdc(conn, kp.publicKey);
+  const sol = await ensureSol(conn, kp.publicKey);
+  console.log(
+    `balance ${(sol / LAMPORTS_PER_SOL).toFixed(3)} SOL · ${await usdcBalance(conn, kp.publicKey)} mUSDC`,
+  );
+
+  const provider = new AnchorProvider(conn, new Wallet(kp), { commitment: "confirmed" });
+  const client = PmAmmClient.fromProvider(provider, PROGRAM_ID, USDC_MINT);
+
+  // Markets need a duration of at least 300 s (enforced on-chain).
+  const { marketId, marketPda } = await client.send.createMarket({
+    name: `Quickstart ${new Date().toISOString().slice(0, 16)}`, // name: 1..64 bytes
+    durationSecs: 3600,
+    initialPriceBps: 5000, // 50% YES
+    depositUsdc: 50, // human units
+  });
+  const market = new PublicKey(marketPda);
+  console.log(`market  ${marketPda}`);
+
+  let m = await client.fetchMarket(market);
+  const before = marketState(m);
+  console.log(`YES     ${(before.price * 100).toFixed(2)}%`);
+
+  // Buy YES with 5 mUSDC. swap() takes RAW 6-dp units. The 2% fee comes off the
+  // USDC leg and estimateSwapOutput is fee-unaware, so quote on 98% of the input
+  // and accept 1% slippage on top.
+  const amountIn = 5_000_000;
+  const { output } = estimateSwapOutput(before.x, before.y, before.lEff, amountIn * 0.98, "yes");
+  const minOut = Math.floor(output * 0.99);
+  await client.send.swap(market, "usdcToYes", amountIn, minOut);
+
+  await sleep(1000);
+  m = await client.fetchMarket(market);
+  const yes = await conn.getTokenAccountBalance(
+    getAssociatedTokenAddressSync(client.yesMint(market), kp.publicKey),
+  );
+  console.log(
+    `bought  ${yes.value.uiAmountString} YES for 5 mUSDC → YES now ${(marketState(m).price * 100).toFixed(2)}%`,
+  );
+  console.log(
+    `\nopen it: ${APP}/market/${marketId}   (the app routes by numeric marketId, not the PDA)`,
+  );
+  console.log(
+    `you are this market's authority: resolve it after it ends with client.send.resolveMarket(market, "yes" | "no")`,
+  );
+}
+
+main().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});
